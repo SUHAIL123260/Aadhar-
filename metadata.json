@@ -1,0 +1,6 @@
+{
+  "name": "Aadhaar Demo Simulator",
+  "description": "Professional Aadhaar profile update simulator and digital ID demo portal with live preview, update history, and biometric lock simulator for practice and demonstration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
